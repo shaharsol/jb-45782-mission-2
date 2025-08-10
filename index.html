@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test 2#</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script defer src="app.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body id="the-body">
+    <form>
+        <h1>Searching Countries</h1>
+        <span>If you want statistics for the whole countries of the world press here: </span>
+        <button id="all">ALL</button>
+        <br>
+        <label for="country">Enter One Country, Please Sir, Have a Good Day Sir:</label>
+        <input id="country"><button id="one-country">One Country</button>
+    </form>
+    <div id="the-statistics">
+    </div>
+    <div id="citizens-tables">
+        <table id="citizens">
+            <thead>
+                <tr>
+                    <th>Country Name</th>
+                    <th>Number of citizens</th>
+                </tr>
+            </thead>
+            <tbody id="citizens-body">
+                <!-- <tr>
+                    <td>Israel</td>
+                    <td>10000000</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+    <div id="region-table">
+        <table id="region">
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Number of countries</th>
+                </tr>
+            </thead>
+            <tbody id="region-body">
+                <!-- <tr>
+                    <td>Asia</td>
+                    <td>2</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+    <div id="currency-table">
+        <table id="currency">
+            <thead>
+                <tr>
+                    <th>Currency</th>
+                    <th>Number of countries</th>
+                </tr>
+            </thead>
+            <tbody id="currency-body">
+                <!-- <tr>
+                    <td>USD</td>
+                    <td>2</td>
+                </tr> -->
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>
