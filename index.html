@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <form id="countries-search-form">
+        <h1>search countries</h1>
+        <button class="btn btn-success" id="all-countries">all</button>
+        <br>
+        <input type="text" id="name-input">
+        <button class="btn btn-success" id="search-country">search</button>
+    </form>
+    <div id="countries-info">
+        <div id="stats-div">
+            Total countries result:
+            <div id="countries-num"></div>
+            Total Countries Population: 
+            <div id="population-num"></div>
+            Average Population:
+            <div id="population-average"></div>
+        </div>
+        <table class="table table-success table-striped">
+            <thead>
+                <th> Country Name</th>
+                <th>Number of citizens</th>
+            </thead>
+            <tbody id="population-table">
+                
+            </tbody>
+        </table>
+
+
+        <table class="table table-success table-striped">
+            <thead>
+                <th> Region</th>
+                <th>Number of countries</th>
+            </thead>
+            <tbody id="region-table"></tbody>
+        </table>
+
+        <table class="table table-success table-striped">
+            <thead>
+                <th>currency</th>
+                <th>Number of countries</th>
+            </thead>
+            <tbody id="currencies-table"></tbody>
+        </table>
+
+    </div>
+</body>
+</html>
