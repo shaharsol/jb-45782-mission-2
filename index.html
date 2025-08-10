@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country info</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body class="bg-light">
+    
+    <div>
+        <form class="card shadow-sm p-3 mb-4" id="myForm">
+            <input required class="form-control mb-2" id="myInput" type="text">
+            <br>
+            <button class="btn btn-primary mb-2" id="myBtn">Search Country</button>
+        </form>
+        <button class="btn btn-outline-secondary mb-2" id="showAllCountries">Show all Countries</button>
+        <br>
+        <button class="btn btn-danger mb-2" id="clearPage">Clear page</button>
+    </div>
+
+    <div class="card shadow-sm p-3 mb-4">
+        <p class="mb-1 fs-5 fw-semibold" id="totalCountries">Total countries result: </p>
+        <p class="mb-1 fs-5 fw-semibold" id="totalPopulation">Total Countries Population: </p>
+        <p class="mb-1 fs-5 fw-semibold" id="avgPopulation">Average Population: </p>
+    </div>
+
+    
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <td class="fw-bold">Country Name</td>
+                <td class="text-end fw-bold">Number of citizens</td>
+            </tr>
+        </thead>
+        <tbody id="tBodyCountry">
+            
+        </tbody>
+    </table>
+    
+    <br><br><br>
+
+    <table class="table table-striped table-hover align-middle">
+        <thead class="table-light">
+            <tr>
+                <td class="fw-bold">Region</td>
+                <td class="text-end fw-bold">Number of countries</td>
+            </tr>
+        </thead>
+        <tbody id="tBodyRegion">
+            
+        </tbody>
+    </table>
+
+    <br><br><br>
+
+    <table class="table table-striped table-hover align-middle">
+    <thead class="table-light">
+        <tr>
+            <td class="fw-bold">Currency Name</td>
+            <td class="text-end fw-bold">Number of countries using it</td>
+        </tr>
+    </thead>
+    <tbody id="tBodyCurrency">
+        
+    </tbody>
+</table>
+
+</body>
+</html>
