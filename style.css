@@ -1,0 +1,19 @@
+body {
+  margin: 0;                       
+  padding: 24px;                    
+}
+h1 { 
+  text-align: center; 
+  margin: 16px 0;
+}
+#table, form, h1, #totalInformaiton, #CountrySearch, #AllRegionsStat, #currencies {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 12px; 
+}
+.buttonstyle { 
+    display: flex; 
+    justify-content: center; 
+    gap: 8px; 
+    flex-wrap: wrap;
+ }
